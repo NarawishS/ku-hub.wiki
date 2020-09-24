@@ -4,4 +4,4 @@ Kasetsart University, a normal announcement board is rarely used and due to the 
 
 The related webboard that is used to be a model for this project is Pantip. Pantip is a popular Thai website used for discussion and sharing aspects towards things people thought.
 
-[back to home](Home)
+**[Go back to Homepage](Home)**
