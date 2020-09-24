@@ -9,3 +9,5 @@
 8. Users can like or dislike comments.
 9. Users can report inappropriate posts to the admin.
 10. Users get notifications when someone comments on their post.
+
+**[Go back to Homepage](Home)**
