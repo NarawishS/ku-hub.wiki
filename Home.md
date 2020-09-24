@@ -1,5 +1,3 @@
-# Home
-
 KU-Hub wiki's homepage
 
 ## Documentations menu
