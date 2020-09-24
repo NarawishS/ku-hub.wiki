@@ -1,5 +1,5 @@
-KU-Hub wiki's homepage
+# KU-Hub wiki's homepage
 
 ## Documentations menu
-* [Vision Statement](https://github.com/NarawishS/ku-hub/wiki/Vision-Statement)
-* [Requirements](https://github.com/NarawishS/ku-hub/wiki/Requirements)
+* [Vision Statement](Vision-Statement)
+* [Requirements](Requirements)
