@@ -1,0 +1,15 @@
+# Iteration 1 Plan
+**Goal**: Create base structure for project webpage. Create login page by using OAuth.
+
+## Features
+1. Have a home page.
+2. Have user authentication features.
+
+## Tasks
+1. Create home page for project.
+2. Create user login using OAuth.
+
+## Evaluation Criteria
+1. All home page navigation links work correctly.
+2. User can login correctly.
+3. All code committed to Github on iteration1 branch and merged into master.
