@@ -1,5 +1,5 @@
 # Iteration 1 Plan
-**Goal**: Create base structure for project webpage. Create login page by using OAuth.
+**Goal**: Basic home page is create and user can login to see the website by using OAuth.
 
 ## Features
 1. Have a home page.
