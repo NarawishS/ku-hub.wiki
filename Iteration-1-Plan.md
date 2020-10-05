@@ -15,7 +15,7 @@
 
 ## Evaluation Criteria
 1. All home page navigation links work correctly.
-2. User can login correctly.
+2. Login feature works correctly.
 3. All code committed to Github on iteration1 branch and merged into master.
 
 **[Go back to Homepage](Home)**
