@@ -7,7 +7,8 @@
 
 ## Tasks
 1. Create home page for project.
-2. Create user login using OAuth.
+2. Implement the view for home page.
+3. Create user login using OAuth.
 
 ## Evaluation Criteria
 1. All home page navigation links work correctly.
