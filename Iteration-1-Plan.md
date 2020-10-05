@@ -6,9 +6,11 @@
 2. Have user authentication features.
 
 ## Tasks
-1. Create home page for project.
+1. Design the UI and navigation. We need:
+    * home page (index).
+    * login page.
 2. Implement the view for home page.
-3. Create user login using OAuth.
+3. Implement Oauth for login page.
 
 ## Evaluation Criteria
 1. All home page navigation links work correctly.
