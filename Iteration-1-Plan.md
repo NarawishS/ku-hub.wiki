@@ -11,6 +11,7 @@
     * login page.
 2. Implement the view for home page.
 3. Implement Oauth for login page.
+4. Create unittest.
 
 ## Evaluation Criteria
 1. All home page navigation links work correctly.
