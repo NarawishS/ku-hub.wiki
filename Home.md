@@ -5,6 +5,8 @@
 * [Requirements](Requirements)
 * Iteration
     * [Iteration 1 Plan](Iteration-1-Plan)
+        * [Review](Iteration-1-Review)
+        * [Retrospective](Iteration-1-Retrospective)
     * [Iteration 2 Plan](Iteration-2-Plan)
-* Retrospective
-    * [Iteration 1](Iteration-1-Retrospective)
+
+    
