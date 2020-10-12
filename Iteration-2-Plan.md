@@ -11,6 +11,9 @@
     * header.
     * detail_message.
 2. migrate.
+3. pull request
+4. fix code
+5. merge to master
 
 ## Evaluation Criteria
 1. Can create a blog with design header and text.
