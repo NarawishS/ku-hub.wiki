@@ -10,8 +10,6 @@
 ## Tasks
 1. Implement search feature
 2. Implement tag feature
-3. open pull request
-4. merge to master
 
 ## Evaluation Criteria
 1. An index page can search tags
