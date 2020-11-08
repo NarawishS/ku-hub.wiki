@@ -14,8 +14,6 @@
 1. Implement like/dislike feature
 2. Create comment
 3. Implement deleted feature
-4. open pull request
-5. merge to master
 
 ## Evaluation Criteria
 1. Each blog can commentated.
