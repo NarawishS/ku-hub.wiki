@@ -31,6 +31,6 @@
 
 ## Security
 
-* Avoid exposing sensitive data and classes
-* Limited approachability of methods, classes, fields, and interfaces
+* Avoid exposing `sensitive data` and classes
+* Limited `approachability` of methods, classes, fields, and interfaces
 
