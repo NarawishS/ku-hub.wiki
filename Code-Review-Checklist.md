@@ -19,9 +19,9 @@
 
 ## Accuracy
 
-* Any loops should be terminated
+* Any loops should be `terminated`
 * Validating files, data, fields
-* Delete unnecessary objects
+* Delete `unnecessary` objects
 * Indexes within bounds
 
 ## Reliability and Robustness
