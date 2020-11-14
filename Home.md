@@ -16,6 +16,6 @@
     * [Iteration 4 Plan](Iteration-4-Plan)
         * [Review](Iteration-4-Review)
         * [Retrospective](Iteration-4-Retrospective)
-* [Code Review Procedure](Code Review Procedure)
-* [Code Review Checklist](Code Review Checklist)
+* [Code Review Procedure](Code-Review-Procedure)
+* [Code Review Checklist](Code-Review-Checklist)
     
