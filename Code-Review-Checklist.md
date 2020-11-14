@@ -12,10 +12,9 @@
 ## Maintainability
 
 * Comments should give the `intelligible` explanation (remove useless comments)
-* Perform `unittest`
+* Perform `unit testing`
 * Provide `doctoring` in each places
 * Run code `analysis tool` (e.g. Pylint, flake8, etc..)
-* Run some `continuous integration` (e.g. Travis-CI)
 
 ## Accuracy
 
@@ -26,8 +25,12 @@
 
 ## Reliability and Robustness
 
-
+* Well-defined unit test
+* Test should cover `all cases` (e.g. normal cases, border cases, edge cases, extreme cases, error cases, etc...)
+* Run some `continuous integration` (e.g. Travis-CI)
 
 ## Security
 
+* Avoid exposing sensitive data and classes
+* Limited approachability of methods, classes, fields, and interfaces
 
