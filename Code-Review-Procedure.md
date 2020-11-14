@@ -1,5 +1,4 @@
 ## Code Review Procedure
-Purpose: 
 |Precondtions||
 |---|---|
 |Review||
