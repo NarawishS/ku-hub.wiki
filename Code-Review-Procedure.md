@@ -1,8 +1,7 @@
 ## Code Review Procedure
-Purpose
-|Section||
-|---|---|
+Purpose: 
 |Precondtions||
+|---|---|
 |Review||
 |After the review||
 |Closure||
