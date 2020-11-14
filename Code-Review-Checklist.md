@@ -26,7 +26,7 @@
 ## Reliability and Robustness
 
 * Well-defined unit test
-* Test should cover `all cases` (e.g. normal cases, border cases, edge cases, extreme cases, error cases, impossible cases, etc...)
+* Test should cover `all cases` (e.g. normal cases, border cases, edge cases, extreme cases, error or impossible cases, etc...)
 * Implement `continuous integration` (e.g. Travis-CI)
 
 ## Security
