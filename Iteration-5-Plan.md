@@ -1,5 +1,5 @@
 # Iteration 5 Plan
-**Goal**: 
+**Goal**: User has their own profile, each blog can set their index image with and edit their texts with tags.
 
 ## Features
 1. Blog
