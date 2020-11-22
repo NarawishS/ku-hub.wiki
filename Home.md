@@ -20,6 +20,8 @@
         * [Review](Iteration-5-Review)
         * [Retrospective](Iteration-5-Retrospective)
     * [Iteration 6 Plan](Iteration-6-Plan)
+        * [Review](Iteration-5-Review)
+        * [Retrospective](Iteration-5-Retrospective)
 
 * [Code Review Procedure](Code-Review-Procedure)
 * [Code Review Checklist](Code-Review-Checklist)
